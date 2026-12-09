@@ -2,11 +2,11 @@
 
 ## Solution And Approval Basis
 
-- Current solution revision ID: `SR-003`
+- Current solution revision ID: `SR-007`
 - Approved requirements baseline: `requirements-doc.md` at SR-003, approved by the Solution Designer within the direction (founder informed); core DEC-001 = A2, the founder's delegation 2026-12-07.
-- Behavior-defining supplements: [`page-texts.md`](page-texts.md) v1 — the founder's approval of this text: `Pending` (DEC-002). The Task requires it before anything public changes.
+- Behavior-defining supplements: [`page-texts.md`](page-texts.md) v4 — approved by the founder 2026-12-09 (DEC-002).
 - User approval of the design: the founder approves the final text (`page-texts.md`); the rest is technical.
-- Design status: `Ready` once DEC-002 is answered.
+- Design status: `Ready`. Founder's DEC-009: no review rounds; publish the text at once, pictures in a second commit.
 - Canonical investigation notes: [`investigation-notes.md`](investigation-notes.md)
 - Authorities read (2026-12-07): `references/architecture-design.md`, `references/design-principles.md`, `references/project-documents.md`; `autobyteus-workspace/DESIGN.md` at 9ab48cc582 (opening rules, project-specific documents, GLOSSARY.md for words); `Created: AutoByteus/.github:DESIGN.md` (this ticket, short); `autobyteus-skills` has no DESIGN.md (FU-001).
 - Conflicts or discrepancies: none.

@@ -3,7 +3,7 @@
 ## Document Status
 
 - Status: `Approved`
-- Current solution revision ID: `SR-003`
+- Current solution revision ID: `SR-007`
 - Package identifier: `github-pages-757`
 - Request / ticket: autobyteus-757 (Project `project_a1377344-25db-482a-97cc-ecfdb0fb495a`)
 - Requested by: `/project_task_manager` (run `project_task_manager_7c8dce0c4a8b44f88e776a83809dee03`), for the founder
@@ -11,7 +11,7 @@
 - Date: 2026-12-07
 - Approved by and reference: `Solution Designer within the direction (user informed)`; the core (DEC-001) by the founder, who left the pick to the Solution Designer: "Which one you think best then choose that one" (2026-12-07); A2 chosen and the founder told in the same conversation.
 - Exact approved requirements baseline / solution revision: this document at SR-003
-- Behavior-defining supplements and their approved versions: [`page-texts.md`](page-texts.md) draft v1, waiting for the founder's approval (DEC-002); its approval governs publishing, not this baseline.
+- Behavior-defining supplements and their approved versions: [`page-texts.md`](page-texts.md) v4, approved by the founder 2026-12-09 (DEC-002).
 
 ## Problem And Desired Outcome
 
@@ -73,7 +73,7 @@
 
 | Requirement ID | Requirement | Related Behavior IDs | Priority | Rationale | Feasibility Evidence | Source / Decision Reference |
 | --- | --- | --- | --- | --- | --- | --- |
-| REQ-001 | Each page's first screen uses the approved core (A2: headline and two lines), adapted to the page, with the four parts the founder named: agent teams, agents across nodes, private network of nodes, phone control | BEH-001..003 | Must | The founder's words | N/A | DEC-001 |
+| REQ-001 | Each page's first screen uses the approved core: the A2 headline, one short line, then a "Supports" list with the founder's four items (2026-12-08): agent teams with mixed runtimes on your own subscriptions; your computers as a private network of nodes whose agents message and delegate Tasks to each other; iPhone and Android, securely; vertical AI applications (build, run, share as a file, publish in the signed list; Proofline and Lead Radar) | BEH-001..003 | Must | The founder's words | N/A | DEC-001 |
 | REQ-002 | Each first screen links autobyteus.com and shows how to get it: desktop download, App Store id6777895941, Android APK, Docker | BEH-001..003 | Must | Task "Scope"; positioning: always link autobyteus.com | N/A | Task |
 | REQ-003 | Each first screen has a picture from an isolated instance with made-up data; nothing of the founder's | BEH-001..003 | Must | Task "Rules" | N/A | Task |
 | REQ-004 | Org description and website, and each repository's description, website and topics, are set | BEH-001..003 | Must | Task "Scope" | N/A | Task |
@@ -141,7 +141,10 @@
 | Decision ID | Question | Why It Matters | Options / Evidence | Reasoning And Recommendation | Decision Owner | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | DEC-001 | The core: headline and first lines | Product wording | Round 1 A/B/C (SE team only; rejected), round 2 A2/B2/C2 | A2: same headline as autobyteus.com; first lines carry all four parts he named | Founder, who left the pick to the Solution Designer ("Which one you think best then choose that one") | Decided: A2 |
-| DEC-002 | Approval of the final text (`page-texts.md`) | Task rule: nothing public before his approval | `page-texts.md` v1 | Show him the complete text; publish only after his yes | Founder | `Needs user` |
+| DEC-007 | Page structure | The founder, 2026-12-08: "human guided self-improving agent team orchestration platform, and then … supports with items": (1) team members with different runtimes, how many, your own subscription; (2) connect your nodes into a private network, agents communicate and delegate Tasks; (3) Android and iOS, securely; (4) vertical AI applications: develop, run, publish, send the file; the two open-source ones | — | Adopted as page-texts.md v2 | Founder | Decided |
+| DEC-008 | The Job Application Team on the public pages | The founder (2026-12-08) named his most-used teams: Software Engineering Team ("software factory"), Marketing Team (publishing on social media), Job Application Team | SE and Marketing teams are public in autobyteus-agents; the Job Application Team is only in the private repository autobyteus-private-agents | A visitor cannot get a team that is not public, so the line would promise something unavailable. Recommend: publish the team in autobyteus-agents first (its own Task; his decision, it is his private package) and then show it linked; otherwise leave it out | Founder: "no job application team not public thanks. does not have to be mentioned in in the page" (2026-12-08) | Decided: left out |
+| DEC-002 | Approval of the final text (`page-texts.md`) | Task rule: nothing public before his approval | `page-texts.md` v4 | Shown in full 2026-12-08 | Founder: "yesss. its just content change, publish immediately" (2026-12-09) | Decided: approved v4 |
+| DEC-009 | Review and timing | The founder: "i think no need to review at all, just pure texts" (2026-12-09) | — | No architecture review, no code review, no separate API/E2E round. Publish the approved text at once; pictures follow in a second commit the same ticket (the text must not wait for screenshots). Keep only the checks publishing itself needs: text equals page-texts.md v4, links open signed out | Founder | Decided |
 | DEC-003 | Where the main README's developer content goes | Task: "below or into docs" | Below, unchanged headings / into docs files | Below, unchanged: no content or anchor is lost, TESTING.md (a rule file) needs no link change; moving 580 lines into docs would only relocate them | Solution Designer | Decided |
 | DEC-004 | Picture on each page | Task: "a picture" | App screenshot (isolated instance) / website tutorial thumbnails / demo video frame | Isolated-instance screenshots: the website's tutorial images may show the founder's real data; a team run shows the core; the skills page suits the skills repository | Solution Designer | Decided |
 | DEC-005 | Skills README: list heading and deprecated entry | First screen of the skills page | Keep "Skill Infographics" / rename to "Skills"; move the deprecated skill last | Rename (most entries have no infographic; no link uses the anchor: `git grep`, `gh search code`); the deprecated skill goes last under "Deprecated", unchanged | Solution Designer | Decided |
