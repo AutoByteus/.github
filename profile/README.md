@@ -28,7 +28,7 @@ Local-first and open source.
 
 ## Watch the demo
 
-[![Watch the AutoByteus demo on YouTube](https://img.youtube.com/vi/_z7Scq7XDmc/hqdefault.jpg)](https://www.youtube.com/watch?v=_z7Scq7XDmc)
+[![Watch the AutoByteus demo on YouTube](https://img.youtube.com/vi/hzZEj8Mg29s/maxresdefault.jpg)](https://www.youtube.com/watch?v=hzZEj8Mg29s)
 
 ## Repositories
 
