@@ -1,0 +1,13 @@
+PASS org page equals page-texts §1
+PASS org page picture lines present
+PASS workspace README starts with page-texts §2
+PASS workspace README developer content unchanged byte for byte
+PASS workspace README keeps all 17 ## headings from Workspace projects to License
+PASS workspace README has the Docker anchor target
+PASS workspace README has the custom application anchor target
+PASS skills README starts with page-texts §3
+PASS skills README keeps all 12 entries unchanged
+PASS skills README order: same order, deprecated entry last
+PASS skills README headings: Skills, Deprecated, Engineering Guides
+PASS skills README Engineering Guides unchanged
+RESULT PASS

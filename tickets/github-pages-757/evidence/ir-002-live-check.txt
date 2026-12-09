@@ -1,0 +1,16 @@
+Signed-out live check, 2026-12-09T08:29:02Z, curl without credentials
+org description: Human-guided, self-improving agent team orchestration platform. Local-first and open source.
+org website: https://autobyteus.com
+autobyteus-workspace description: AutoByteus: human-guided, self-improving agent team orchestration platform. Mixed-runtime agent teams, a private network of your own nodes, iPhone and Android apps, and vertical AI applications.
+autobyteus-workspace homepage: https://autobyteus.com
+autobyteus-workspace topics: ['agent-orchestration', 'agent-teams', 'ai-agents', 'ai-applications', 'desktop-app', 'local-first', 'multi-agent', 'self-hosted', 'tailscale', 'typescript']
+autobyteus-skills description: Reusable skills for AutoByteus agents and agent teams (SKILL.md folders).
+autobyteus-skills homepage: https://autobyteus.com
+autobyteus-skills topics: ['agent-skills', 'ai-agents', 'autobyteus', 'codex', 'skills']
+https://github.com/AutoByteus: HTTP 200, headline lines 1, skills-intro lines 2, docker anchor ids 0, picture refs 1, new video refs 1
+https://github.com/AutoByteus/autobyteus-workspace: HTTP 200, headline lines 2, skills-intro lines 7, docker anchor ids 1, picture refs 2, new video refs 0
+https://github.com/AutoByteus/autobyteus-skills: HTTP 200, headline lines 0, skills-intro lines 2, docker anchor ids 0, picture refs 2, new video refs 0
+200 480225 bytes https://raw.githubusercontent.com/AutoByteus/.github/main/profile/images/agent-team-run.png
+200 1153 bytes https://raw.githubusercontent.com/AutoByteus/.github/main/profile/images/autobyteus-icon.svg
+200 480225 bytes https://raw.githubusercontent.com/AutoByteus/autobyteus-workspace/personal/docs/images/readme/agent-team-run.png
+200 345716 bytes https://raw.githubusercontent.com/AutoByteus/autobyteus-skills/main/docs/images/autobyteus-skills-page.png
