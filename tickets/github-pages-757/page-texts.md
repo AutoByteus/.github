@@ -4,7 +4,7 @@ Normative text for the three GitHub pages and their About fields. Implementation
 image file names and the bracketed `[picture: …]` placeholders become real images. A change to any wording goes back
 to the Solution Designer and the founder.
 
-Status: draft v4 (2026-12-08; v2 + the founder's public teams in item 1; Job Application Team left out, DEC-008), the founder's structure (headline, then "Supports" with four items); APPROVED by the founder 2026-12-09: "yesss. its just content change, publish immediately" (DEC-002). v1 (2026-12-07) is in git history (6bc3107).
+Status: draft v4 (2026-12-08; v2 + the founder's public teams in item 1; Job Application Team left out, DEC-008), the founder's structure (headline, then "Supports" with four items); APPROVED by the founder 2026-12-09: "yesss. its just content change, publish immediately" (DEC-002). Later the same day the founder changed the demo video (DEC-010): "can you use this video in the github page https://www.youtube.com/watch?v=hzZEj8Mg29s this is our demo video". v1 (2026-12-07) is in git history (6bc3107).
 
 Shared links (used on all three pages):
 
@@ -53,7 +53,7 @@ Local-first and open source.
 
 ## Watch the demo
 
-[![Watch the AutoByteus demo on YouTube](https://img.youtube.com/vi/_z7Scq7XDmc/hqdefault.jpg)](https://www.youtube.com/watch?v=_z7Scq7XDmc)
+[![Watch the AutoByteus demo on YouTube](https://img.youtube.com/vi/hzZEj8Mg29s/maxresdefault.jpg)](https://www.youtube.com/watch?v=hzZEj8Mg29s)
 
 ## Repositories
 

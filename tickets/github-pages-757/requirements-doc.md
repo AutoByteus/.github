@@ -3,7 +3,7 @@
 ## Document Status
 
 - Status: `Approved`
-- Current solution revision ID: `SR-007`
+- Current solution revision ID: `SR-008`
 - Package identifier: `github-pages-757`
 - Request / ticket: autobyteus-757 (Project `project_a1377344-25db-482a-97cc-ecfdb0fb495a`)
 - Requested by: `/project_task_manager` (run `project_task_manager_7c8dce0c4a8b44f88e776a83809dee03`), for the founder
@@ -24,7 +24,7 @@
 
 | Behavior ID | Kind | Related Scenario IDs | Evidence-Backed Current Behavior | Desired Behavior | Intentionally Preserved Behavior | Investigation Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| BEH-001 | User | SCN-001 | Org page: "workspace for AI agents, teams, and organizations"; no website/download; org description and website empty | Approved core, logo, picture, get-it links, what-you-get list; org description and website set | The demo video; links to the workspace, agents and skills repositories | investigation-notes Source Log |
+| BEH-001 | User | SCN-001 | Org page: "workspace for AI agents, teams, and organizations"; no website/download; org description and website empty | Approved core, logo, picture, get-it links, Supports list; org description and website set; the founder's new demo video (DEC-010) | A demo video section; links to the workspace, agents and skills repositories | investigation-notes Source Log |
 | BEH-002 | User | SCN-002 | Main README starts "Monorepo workspace …"; About empty | The same core first screen and a Get AutoByteus section, then "For developers" | Every developer section from `## Workspace projects` to `## License`, unchanged, with the same headings, so existing anchor links work | README.md at 9ab48cc582; TESTING.md lines 783-784 link README anchors |
 | BEH-003 | User | SCN-003 | Skills README: no product link; deprecated skill first; About empty | Says what the skills are, introduces AutoByteus with links and a picture; deprecated skill last | Every skill entry, its text and image | skills README at 44c8f5e |
 
@@ -145,6 +145,7 @@
 | DEC-008 | The Job Application Team on the public pages | The founder (2026-12-08) named his most-used teams: Software Engineering Team ("software factory"), Marketing Team (publishing on social media), Job Application Team | SE and Marketing teams are public in autobyteus-agents; the Job Application Team is only in the private repository autobyteus-private-agents | A visitor cannot get a team that is not public, so the line would promise something unavailable. Recommend: publish the team in autobyteus-agents first (its own Task; his decision, it is his private package) and then show it linked; otherwise leave it out | Founder: "no job application team not public thanks. does not have to be mentioned in in the page" (2026-12-08) | Decided: left out |
 | DEC-002 | Approval of the final text (`page-texts.md`) | Task rule: nothing public before his approval | `page-texts.md` v4 | Shown in full 2026-12-08 | Founder: "yesss. its just content change, publish immediately" (2026-12-09) | Decided: approved v4 |
 | DEC-009 | Review and timing | The founder: "i think no need to review at all, just pure texts" (2026-12-09) | — | No architecture review, no code review, no separate API/E2E round. Publish the approved text at once; pictures follow in a second commit the same ticket (the text must not wait for screenshots). Keep only the checks publishing itself needs: text equals page-texts.md v4, links open signed out | Founder | Decided |
+| DEC-010 | The demo video on the organization page | The founder to the implementation engineer, 2026-12-09: "can you use this video in the github page https://www.youtube.com/watch?v=hzZEj8Mg29s this is our demo video" | Old `_z7Scq7XDmc` → new `hzZEj8Mg29s` | Adopted; published in `.github` a66f923 | Founder | Decided |
 | DEC-003 | Where the main README's developer content goes | Task: "below or into docs" | Below, unchanged headings / into docs files | Below, unchanged: no content or anchor is lost, TESTING.md (a rule file) needs no link change; moving 580 lines into docs would only relocate them | Solution Designer | Decided |
 | DEC-004 | Picture on each page | Task: "a picture" | App screenshot (isolated instance) / website tutorial thumbnails / demo video frame | Isolated-instance screenshots: the website's tutorial images may show the founder's real data; a team run shows the core; the skills page suits the skills repository | Solution Designer | Decided |
 | DEC-005 | Skills README: list heading and deprecated entry | First screen of the skills page | Keep "Skill Infographics" / rename to "Skills"; move the deprecated skill last | Rename (most entries have no infographic; no link uses the anchor: `git grep`, `gh search code`); the deprecated skill goes last under "Deprecated", unchanged | Solution Designer | Decided |
