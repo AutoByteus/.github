@@ -35,3 +35,7 @@ autobyteus.com; the positioning file; autobyteus-agents; DESIGN.md, TESTING.md, 
 ## Done when (Task)
 
 The three pages are published and checked as a signed-out visitor sees them (links work), the About fields are set, and the worktrees and branches are finalized and cleaned up. Delivery returns `Delivery Completed` to the Solution Designer.
+
+## Route recorded
+
+2026-12-09: `get_handoff_rules` → Small/Low rule → sent to `/implementation_engineer` (run `implementation_engineer_fac3fd5dc48445a8b1be8035ba6d1517`), delivered.
